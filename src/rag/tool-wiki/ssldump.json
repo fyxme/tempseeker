@@ -1,0 +1,19 @@
+{
+    "title": "ssldump",
+    "explanation": "TLS/SSL analyzer that can parse SSL/TLS records inside TCP connections and (when possible) decrypt application data.",
+    "examples": [
+        {
+            "query": "Attempt to decrypt (-d) SSL/TLS from a pcap using a given private key and print all records (-A) without performing DNS/hostname lookups (-n)",
+            "command":"ssldump -r <encrypted.pcap> -k <private key file> -n -A -d"
+        }
+    ],
+    "categories": [
+        "crypto",
+        "networking"
+    ],
+    "tags": [
+        "crypto",
+        "networking",
+        "pcap"
+    ]
+}

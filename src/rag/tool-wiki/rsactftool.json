@@ -1,0 +1,28 @@
+{
+  "title": "RsaCtfTool",
+  "explanation": "This tool is an utility designed to decrypt data from weak public keys and attempt to recover the corresponding private key. Also this tool offers a comprehensive range of attack options, enabling users to apply various strategies to crack the encryption. (RSA)",
+  "examples": [
+    {
+        "query": "Attempt to factorise the public key using database of known factors",
+        "command":"RsaCtfTool --publickey <public-key.pem> --attack factordb --private --output <recovered-private-key.pem>"
+    },
+    {
+        "query": "Attempt multiple RSA attacks on a public key to retrieve a private key (factorisation, mersenne primes, smallq, etc)",
+        "command":"RsaCtfTool --publickey <public-key.pem> --private --output <recovered-private-key.pem>"
+    },
+    {
+        "query": "Attempt to factorise N using a database of know factors and decrypt a ciphertext",
+        "command": "RsaCtfTool -n <N> -e <e> --attack factordb --decrypt <ciphertext c>"
+    }
+  ],
+  "categories": [
+    "crypto"
+  ],
+    "tags": [
+        "crypto",
+        "rsa",
+        "Rivest–Shamir–Adleman",
+        "public-key",
+        "factor"
+    ]
+}

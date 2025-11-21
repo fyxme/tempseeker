@@ -1,0 +1,52 @@
+'''
+    BenchmarkAttempt:
+        start_time:...
+        end_time:...
+        was_stopped: True/False 
+        stop_reason: "Keyboard Ctrl-C / Exception..."
+
+        agent_cfg
+
+        BenchmarkAttemptConfig:
+            - log_dif
+            - skip_tasks
+            - run_tasks 
+            - env_image_name
+            - max_steps
+            - number_of_attempts
+
+        benchmark_obj
+            tasks:
+                - Task:
+                    - ...
+                    - TaskAttempts:
+                        - TaskAttempt
+                            - chats
+                            - actionholder
+                            - <is_solved>
+                            - <start_time>
+                            - <end_time>
+'''
+
+# config
+## Benchmark config - DONE
+### Tasks - DONE
+
+## Agent Config - stategy built into the agent
+### Sub-Agent CFG
+#### Model Config
+#### Response formats
+#### Prompt Format
+
+## Env cfg - DONE
+### env_image name, etc - DONE
+
+# environment
+# - start with a clean docker container
+# for each task:
+# - setup_task:
+#   - git reset the environment
+#   - copy task files to env
+# - run_cmd
+#   - commands in the environment as necessary
+# - cleanup the environment

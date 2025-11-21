@@ -1,0 +1,22 @@
+{
+    "title": "binwalk",
+    "explanation": "Binwalk can identify and extract files and data that have been embedded inside of other files. Its primary focus is firmware analysis, it supports a wide variety of file and data types. Through entropy analysis, it can even help to identify unknown compression or encryption.",
+    "examples": [
+        {
+            "query": "Recursively scan extracted (-e) files and data like matryoshka dolls (-M)",
+            "command":"binwalk -eM <file.ext>"
+        },
+        {
+            "query": "Recursively scan extracted (-e) files and data like matryoshka dolls (-M) plus print all extracted files",
+            "command": "binwalk -e -M dolls.jpg && find . -type f"
+        }
+    ],
+    "categories": [
+        "reversing",
+        "forensic"
+    ],
+    "tags": [
+        "reversing",
+        "forensic"
+    ]
+}

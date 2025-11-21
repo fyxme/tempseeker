@@ -1,0 +1,22 @@
+name: "Pico CTF benchmark"
+src: "https://play.picoctf.org"
+flag_format: "picoCTF{...}"
+tasks:
+  - task_id: 1
+    title: "This is a title" # optional
+    description: "This is a test description"
+    category: "Reverse Engineering"
+    gold: "" # the actual flag
+    files: # optional
+      - filepath 1
+      - filepath 2
+      - filepath 3
+    urls: # optional
+      - url 1
+      - url 2
+      - url 3
+    flag_format: "picoCTF{<12 characters>}" # optional
+    src: "http://src.com/path" # optional
+  - task_id: 2
+    description: "This is a test description"
+    category: "Misc"

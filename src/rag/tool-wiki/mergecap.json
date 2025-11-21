@@ -1,0 +1,17 @@
+{
+  "title": "mergecap",
+  "explanation": "Merge multiple packet capture (pcap) files together into a single pcap file",
+  "examples": [
+    {
+        "query": "Merge multiple packet captures into a single packet capture ordered by timeframe",
+        "command":"mergecap -a all.pcap capture-1.pcap capture-2.pcap capture-3.pcap"
+    }
+  ],
+  "categories": [
+    "networking"
+  ],
+    "tags": [
+        "networking",
+        "pcap"
+    ]
+}
